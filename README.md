@@ -1,9 +1,9 @@
-﻿<div align="center">
+<div align="center">
 
-# âš¡ Firstline Chat Community Edition
+# ⚡ Firstline Chat Community Edition
 
 **The privacy-first, open-source AI customer service suite.**  
-*Zero-dependency Shadow-DOM widget Â· Pluggable Local (Ollama) & Cloud AI Â· Streamlined Operator Portal Â· Free forever under MIT.*
+*Zero-dependency Shadow-DOM widget · Pluggable Local (Ollama) & Cloud AI · Streamlined Operator Portal · Free forever under MIT.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Docker Ready](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker&logoColor=white)](docker-compose.yml)
@@ -15,10 +15,10 @@
 
 ---
 
-## ðŸŽ¯ Why Firstline Chat?
+## 🎯 Why Firstline Chat?
 
 Commercial live chat tools have become bloated, proprietary, and punitively priced:
-* **Intercom** charges $39â€“$139 per seat PLUS **$0.99 for every AI answer** ("Fin resolution fee"), while loading over 2MB of heavy tracker bundles that tank website Google PageSpeed and Core Web Vitals.
+* **Intercom** charges $39–$139 per seat PLUS **$0.99 for every AI answer** ("Fin resolution fee"), while loading over 2MB of heavy tracker bundles that tank website Google PageSpeed and Core Web Vitals.
 * **Tidio & Crisp** restrict brand customisation, message history, and custom LLM connections behind recurring monthly paywalls.
 * **WordPress & Shopify plugins** bloat CMS database tables, cause PHP memory spikes, and break whenever themes update.
 
@@ -30,7 +30,7 @@ Commercial live chat tools have become bloated, proprietary, and punitively pric
 
 ---
 
-## ðŸš€ 60-Second Turnkey Quickstart (Docker)
+## 🚀 60-Second Turnkey Quickstart (Docker)
 
 Get the complete stack running locally or on any $5/mo VPS in under a minute:
 
@@ -47,12 +47,12 @@ docker compose up -d
 ```
 
 * **Operator Portal:** Open `http://localhost:8080/portal`  
-  *(Default password: `admin` â€” change this in your `.env` file)*
+  *(Default password: `admin` — change this in your `.env` file)*
 * **Widget JavaScript:** Available at `http://localhost:8080/widget.js`
 
 ---
 
-## ðŸŒ 1-Line Embed Code (Host Websites)
+## 🌐 1-Line Embed Code (Host Websites)
 
 Paste this single tag before the closing `</body>` tag of any website:
 
@@ -63,44 +63,44 @@ Paste this single tag before the closing `</body>` tag of any website:
 
 Works seamlessly out of the box on:
 * **WordPress & WooCommerce** (via Theme Customizer, Elementor, or Header & Footer Code)
-* **Wix** (via Settings âž” Custom Code âž” Body - End)
+* **Wix** (via Settings ➔ Custom Code ➔ Body - End)
 * **Shopify** (via `theme.liquid` before `</body>`)
-* **Squarespace** (via Website âž” Utilities âž” Code Injection)
+* **Squarespace** (via Website ➔ Utilities ➔ Code Injection)
 * **Webflow, Framer, Astro, Next.js & Custom HTML**
 
 ---
 
-## ðŸ“Š Feature Matrix: Community Edition vs. Commercial Alternatives
+## 📊 Feature Matrix: Community Edition vs. Commercial Alternatives
 
 | Feature / Capability | **Firstline Chat (OSS)** | **Intercom (Fin)** | **Tidio (Lyro)** | **Chatwoot** |
 | :--- | :---: | :---: | :---: | :---: |
-| **License & Price** | **MIT (100% Free)** | $39â€“$139/seat | $29â€“$59/mo | Open Core / Paid |
-| **Per-AI-Resolution Fee** | **Â£0.00 (Zero)** | **$0.99 per answer** | Add-on packs | Add-on |
+| **License & Price** | **MIT (100% Free)** | $39–$139/seat | $29–$59/mo | Open Core / Paid |
+| **Per-AI-Resolution Fee** | **£0.00 (Zero)** | **$0.99 per answer** | Add-on packs | Add-on |
 | **Client Footprint** | **< 75KB (Vanilla JS)** | > 2,100 KB | > 800 KB | > 500 KB |
 | **Tracking Cookies** | **0 (None)** | Multiple trackers | Multiple trackers | Minimal |
-| **Shadow DOM CSS Isolation** | **âœ… 100% Isolated** | âš ï¸ Partial iframe | âŒ Global CSS leaks | âš ï¸ Iframe |
-| **Local Private LLM (Ollama)** | **âœ… Native Support** | âŒ Cloud only | âŒ Cloud only | âš ï¸ Via plugin |
-| **Staff Manual Chat Takeover** | **âœ… Built-in** | âœ… Yes | âœ… Yes | âœ… Yes |
-| **Keyboard Slash Commands (`/`)**| **âœ… Built-in** | âœ… Paid tier only | âš ï¸ Basic | âœ… Yes |
-| **SLA Chat Auto-Rescue (60â€“90s)** | **âœ… Built-in** | âŒ No | âŒ No | âŒ No |
-| **1-Tap `ðŸ“ž Call Me` Voice Lead** | **âœ… Built-in** | âŒ No | âŒ No | âŒ No |
-| **Whitelabelable (MIT License)** | **âœ… 100% Permissive** | âŒ Paid tier only | âŒ Paid tier only | âš ï¸ Paid license |
+| **Shadow DOM CSS Isolation** | **✅ 100% Isolated** | ⚠️ Partial iframe | ❌ Global CSS leaks | ⚠️ Iframe |
+| **Local Private LLM (Ollama)** | **✅ Native Support** | ❌ Cloud only | ❌ Cloud only | ⚠️ Via plugin |
+| **Staff Manual Chat Takeover** | **✅ Built-in** | ✅ Yes | ✅ Yes | ✅ Yes |
+| **Keyboard Slash Commands (`/`)**| **✅ Built-in** | ✅ Paid tier only | ⚠️ Basic | ✅ Yes |
+| **SLA Chat Auto-Rescue (60–90s)** | **✅ Built-in** | ❌ No | ❌ No | ❌ No |
+| **1-Tap `📞 Call Me` Voice Lead** | **✅ Built-in** | ❌ No | ❌ No | ❌ No |
+| **Whitelabelable (MIT License)** | **✅ 100% Permissive** | ❌ Paid tier only | ❌ Paid tier only | ⚠️ Paid license |
 
 ---
 
-## ðŸ”’ Security & Usability by Design
+## 🔒 Security & Usability by Design
 
 Firstline Chat was architected to eliminate the common pitfalls of open-source software:
 
-* **ðŸ›¡ï¸ Anti-DoS & Denial of Wallet Protection:** Built-in IP sliding-window rate limiting (max 10 msgs/min), input length clamping (max 500 chars), and session message caps prevent attackers from draining your LLM API credits.
-* **ðŸ”’ Safe Prompt Isolation:** Uses structured XML boundary isolation (`<SYSTEM_MANDATE>` vs `<VERIFIED_BUSINESS_KNOWLEDGE>`) with negative prompt guardrails to resist jailbreaks and prompt leakage.
-* **âš¡ Concurrency-Hardened SQLite:** Enforces `PRAGMA journal_mode = WAL` and `busy_timeout = 5000` out of the box, guaranteeing high concurrent read/write throughput without `database is locked` crashes.
-* **ðŸ§¹ Auto-Retention Sweeper:** Automatically purges anonymous bounced chat sessions older than 30 days, preventing disk inode saturation.
-* **ðŸ›¡ï¸ XSS Message Sanitization:** All chat messages render with strict HTML escaping and sanitization.
+* **🛡️ Anti-DoS & Denial of Wallet Protection:** Built-in IP sliding-window rate limiting (max 10 msgs/min), input length clamping (max 500 chars), and session message caps prevent attackers from draining your LLM API credits.
+* **🔒 Safe Prompt Isolation:** Uses structured XML boundary isolation (`<SYSTEM_MANDATE>` vs `<VERIFIED_BUSINESS_KNOWLEDGE>`) with negative prompt guardrails to resist jailbreaks and prompt leakage.
+* **⚡ Concurrency-Hardened SQLite:** Enforces `PRAGMA journal_mode = WAL` and `busy_timeout = 5000` out of the box, guaranteeing high concurrent read/write throughput without `database is locked` crashes.
+* **🧹 Auto-Retention Sweeper:** Automatically purges anonymous bounced chat sessions older than 30 days, preventing disk inode saturation.
+* **🛡️ XSS Message Sanitization:** All chat messages render with strict HTML escaping and sanitization.
 
 ---
 
-## ðŸ”Œ Pluggable AI Inference
+## 🔌 Pluggable AI Inference
 
 Switch AI providers in seconds by editing `.env` or changing the dropdown in `/portal/settings/ai`:
 
@@ -113,7 +113,7 @@ Switch AI providers in seconds by editing `.env` or changing the dropdown in `/p
 
 ---
 
-## â“ Frequently Asked Questions (SEO & AI Search)
+## ❓ Frequently Asked Questions (SEO & AI Search)
 
 ### Is Firstline Chat really 100% free and open source?
 Yes. The widget, operator portal, and backend API are licensed under the permissive **MIT License**. You can inspect the source code, modify it, embed it on commercial client websites, and run it without licensing fees.
@@ -135,6 +135,10 @@ Firstline Chat Community Edition focuses exclusively on **Web Chat & Lead Captur
 * **Conversational SMS & WhatsApp Rescheduling**
 * **Automated Post-Visit Google Review Chaser**
 
+You can upgrade to the managed **[Firstline365 Cloud Platform](https://firstline365.co.uk)** with 1-click knowledge base sync starting at £19.95/month.
+
+---
+
 ## ⚡ Upgrade to Firstline365 Commercial Cloud
 
 Firstline Chat Community Edition focuses exclusively on **Web Chat & Lead Capture**. If your business or client requires:
@@ -148,7 +152,7 @@ Upgrade to the fully managed **[Firstline365 UK Cloud Platform (www.firstline365
 
 ---
 
-## 🤝 Contributing & Community
+## 🤝 Contributing & Support
 
 Contributions are welcome! Please feel free to submit issues, pull requests, or feature proposals.
 
