@@ -1,0 +1,31 @@
+﻿{
+  \"name\": \"firstline365webchat\",
+  \"version\": \"1.0.0\",
+  \"description\": \"Privacy-first, open-source AI live chat suite with zero-dependency Shadow DOM widget, pluggable Ollama/Gemini/OpenAI AI, and streamlined operator portal.\",
+  \"main\": \"server.mjs\",
+  \"type\": \"module\",
+  \"scripts\": {
+    \"start\": \"node server.mjs\",
+    \"dev\": \"node --watch server.mjs\"
+  },
+  \"repository\": {
+    \"type\": \"git\",
+    \"url\": \"https://github.com/mark-dev-uk/firstline365webchat.git\"
+  },
+  \"keywords\": [
+    \"chat\",
+    \"livechat\",
+    \"ai-chatbot\",
+    \"wordpress-chat\",
+    \"shopify-chat\",
+    \"wix-chat\",
+    \"ollama\",
+    \"gemini\",
+    \"openai\",
+    \"intercom-alternative\",
+    \"customer-service\",
+    \"open-source\"
+  ],
+  \"author\": \"Firstline365 (https://www.firstline365.co.uk)\",
+  \"license\": \"MIT\"
+}
