@@ -509,7 +509,20 @@
       const assistantMsg = { role: 'assistant', content: '' };
       this.messages.push(assistantMsg);
 
-      const hp = this.shadowRoot.querySelector('.fl-hp-field')?.value || '';
+      // Automated Headless & Script Detection
+      const isWebDriver = Boolean(
+        navigator.webdriver ||
+        window.document.documentElement.getAttribute('webdriver') ||
+        window.__nightmare ||
+        window._phantom ||
+        window.callPhantom ||
+        (navigator.languages && navigator.languages.length === 0)
+      );
+
+      let hp = this.shadowRoot.querySelector('.fl-hp-field')?.value || '';
+      if (isWebDriver) {
+        hp = 'bot_webdriver_detected';
+      }
 
       try {
         const turnstileToken = await this.freshTurnstileToken();
